@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Working with Lists</title>
+    <style>
+    :root{
+        --bg-dark:#0f0014;
+        --bg-deep:#2b001f;
+        --accent:#ff3fa6;
+        --accent-2:#ff1f8f;
+        --card:#35001a;
+        --border:#ff2fa0;
+        --text:#ffeef6;
+    }
+
+    body{
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background: radial-gradient(circle at 20% 20%, #3a001f 0%, var(--bg-deep) 35%, var(--bg-dark) 100%);
+        color: var(--text);
+        background-attachment: fixed;
+        background-size: cover;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+    }
+
+    div{
+        color: var(--text);
+        border: 1px solid rgba(255,47,160,0.25);
+        background: linear-gradient(180deg, rgba(255,63,166,0.05), rgba(255,31,143,0.03));
+        font-size: 20px;
+        padding: 12px;
+        border-radius: 8px;
+        box-shadow: 0 8px 20px rgba(20,0,10,0.6), inset 0 1px 0 rgba(255,238,246,0.02);
+    }
+
+    #display{
+        margin-top: 20px;
+        padding: 12px;
+        width: fit-content;
+        min-width: 200px;
+        background: linear-gradient(180deg, var(--card), #21000f);
+        border: 1px solid rgba(255,47,160,0.4);
+    }
+
+    h1, h2, h3, p, a {
+        color: var(--accent);
+    }
+
+    a:hover {
+        color: var(--accent-2);
+        text-decoration: underline;
+    }
+    </style>
+</head>
+<body>
+    <div id="display"></div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
